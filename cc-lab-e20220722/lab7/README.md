@@ -9,7 +9,7 @@
 
 ## 1. DynamoDB table
 
-![Fruits table](image/01-dynamodb-table.png)
+![Fruits table](images/01-dynamodb-table.png)
 
 Created the `Fruits` DynamoDB table in the `us-east-1` region with the following configuration:
 
@@ -20,7 +20,7 @@ Created the `Fruits` DynamoDB table in the `us-east-1` region with the following
 
 ## 2. Table items
 
-![Items in the Fruits table](image/02-dynamodb-items.png)
+![Items in the Fruits table](images/02-dynamodb-items.png)
 
 Populated the table using Python and the AWS SDK (boto3).
 
@@ -32,7 +32,7 @@ Populated the table using Python and the AWS SDK (boto3).
 
 ## 3. REST API resources
 
-![API resources and methods](image/03-api-resources.png)
+![API resources and methods](images/03-api-resources.png)
 
 Created a Regional REST API named `FruitsAPI` with two endpoints:
 
@@ -45,13 +45,13 @@ Both methods integrate directly with DynamoDB using the IAM LabRole.
 
 ## 4. GET mapping template
 
-![GET mapping template](image/04-get-mapping-template.png)
+![GET mapping template](images/04-get-mapping-template.png)
 
 The mapping template transforms the path parameter `name` and query parameter `color` into the JSON structure required by DynamoDB's GetItem operation.
 
 ## 5. POST /fruit
 
-![CloudShell POST response and GET verification for green Grapes](image/05-post-request.png)
+![CloudShell POST response and GET verification for green Grapes](images/05-post-request.png)
 
 Successfully added a new fruit using `add_fruit.py`.
 
@@ -69,7 +69,7 @@ The POST operation returned an empty JSON object `{}`. A subsequent GET request 
 
 ## 6. GET /fruit/{name}
 
-![CloudShell GET response for a red Apple](image/06-get-request.png)
+![CloudShell GET response for a red Apple](images/06-get-request.png)
 
 Successfully retrieved an item using `get_fruit.py`.
 
@@ -99,7 +99,7 @@ Response:
 
 ## 7. Stage and Invoke URL
 
-![Stage v1](image/07-stage.png)
+![Stage v1](images/07-stage.png)
 
 Successfully deployed FruitsAPI to the `v1` stage.
 
